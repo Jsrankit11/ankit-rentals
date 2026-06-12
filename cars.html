@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Luxury Fleet — Ankit Rentals</title>
+  <meta name="description" content="Browse our luxury car rental fleet. Filter by brand, type, and price to find the perfect supercar or SUV for your drive.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2300f2fe%22/><text y=%2270%22 x=%2225%22 font-size=%2255%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22%230a0e29%22>AR</text></svg>">
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="loader-brand">Ankit Rentals</div>
+    <div class="loader-track-bg">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo-link">
+        <div class="logo-img-mock">
+          <i data-lucide="key-round"></i>
+        </div>
+        <span class="logo-text">Ankit Rentals</span>
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <div class="nav-cta-box">
+        <a href="login.html" class="nav-login">Sign In</a>
+        <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="cars-hero-banner">
+      <div class="container">
+        <span class="section-tag">Elite fleet catalog</span>
+        <h1 class="section-title">Select Your <span>Luxury Experience</span></h1>
+        <p class="section-desc" style="max-width:650px;">Choose from our collection of handpicked hypercars, V12 track icons, and executive sports utility vehicles.</p>
+      </div>
+    </section>
+
+    <section class="catalog-layout bg-white-section" style="padding-top:0px;">
+      <div class="container">
+        <div class="cars-main-layout">
+          
+          <aside class="filter-sidebar light-glass-card">
+            <h3 style="font-family:var(--font-headings); font-weight:800; font-size:1.2rem; margin-bottom:25px; display:flex; align-items:center; gap:8px;">
+              <i data-lucide="sliders-horizontal" style="color:var(--secondary-neon)"></i> Filter Hub
+            </h3>
+            
+            <div class="filter-section">
+              <h4 class="filter-title">Brand</h4>
+              <div class="filter-options">
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-brand-checkbox" value="lamborghini"> Lamborghini
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-brand-checkbox" value="porsche"> Porsche
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-brand-checkbox" value="ferrari"> Ferrari
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-brand-checkbox" value="audi"> Audi
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-brand-checkbox" value="mercedes"> Mercedes
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-brand-checkbox" value="bmw"> BMW
+                </label>
+              </div>
+            </div>
+            
+            <div class="filter-section">
+              <h4 class="filter-title">Category</h4>
+              <div class="filter-options">
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-type-checkbox" value="sports"> Coupe / Sports
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-type-checkbox" value="suv"> Luxury SUV
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" class="filter-type-checkbox" value="sedan"> Sedan
+                </label>
+              </div>
+            </div>
+            
+            <div class="filter-section">
+              <h4 class="filter-title">Price Per Day</h4>
+              <div class="range-slider-box">
+                <input type="range" id="filter-price-range" min="200" max="1000" step="50" value="1000">
+                <div class="range-values">
+                  <span>Min: $200</span>
+                  <span id="price-range-val" style="font-weight:700; color:var(--secondary-neon)">$1,000</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <div class="cars-catalog-box">
+            <div class="catalog-header">
+              <div class="search-bar-wrap">
+                <i data-lucide="search"></i>
+                <input type="text" id="search-catalog" class="search-catalog-input" placeholder="Search brands, specific models...">
+              </div>
+              
+              <span class="catalog-results-count" id="results-count">Showing 12 luxury vehicles</span>
+            </div>
+            
+            <div class="catalog-grid">
+              
+              <div class="car-card glass-card catalog-car-item" data-name="Aventador SVJ" data-brand="lamborghini" data-type="sports" data-price="950">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+                  <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=600&q=80" alt="Lamborghini Aventador SVJ">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Lamborghini</span>
+                  <h3 class="car-title">Aventador SVJ</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 2 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$950<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=lamborghini" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="911 GT3 RS" data-brand="porsche" data-type="sports" data-price="650">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+                  <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Porsche 911 GT3 RS">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Porsche</span>
+                  <h3 class="car-title">911 GT3 RS</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 2 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> PDK</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$650<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=porsche" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="R8 Spyder V10" data-brand="audi" data-type="sports" data-price="580">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.8</div>
+                  <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=600&q=80" alt="Audi R8 Spyder">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Audi</span>
+                  <h3 class="car-title">R8 Spyder V10</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 2 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$580<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=audi" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="F8 Tributo" data-brand="ferrari" data-type="sports" data-price="880">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 5.0</div>
+                  <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=600&q=80" alt="Ferrari F8 Tributo">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Ferrari</span>
+                  <h3 class="car-title">F8 Tributo</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 2 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$880<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=ferrari" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="AMG GT R" data-brand="mercedes" data-type="sports" data-price="450">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.8</div>
+                  <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80" alt="Mercedes-AMG GT R">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Mercedes</span>
+                  <h3 class="car-title">AMG GT R</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 2 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$450<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=mercedes" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="M4 Competition" data-brand="bmw" data-type="sports" data-price="320">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.7</div>
+                  <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=600&q=80" alt="BMW M4 Competition">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">BMW</span>
+                  <h3 class="car-title">M4 Competition</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 4 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$320<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=bmw" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="Vantage V8" data-brand="aston-martin" data-type="sports" data-price="500">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+                  <img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?auto=format&fit=crop&w=600&q=80" alt="Aston Martin Vantage">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Aston Martin</span>
+                  <h3 class="car-title">Vantage V8</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 2 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$500<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=aston-martin" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="Model S Plaid" data-brand="tesla" data-type="sedan" data-price="290">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+                  <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=80" alt="Tesla Model S Plaid">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Tesla</span>
+                  <h3 class="car-title">Model S Plaid</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 5 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Single</div>
+                    <div class="car-spec-item"><i data-lucide="zap"></i> Electric</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$290<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=tesla" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="BMW X7 SUV" data-brand="bmw" data-type="suv" data-price="280">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.8</div>
+                  <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80" alt="BMW X7 xDrive">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">BMW</span>
+                  <h3 class="car-title">X7 xDrive50i</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 7 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$280<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=bmw-x7" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="Audi RS Q8" data-brand="audi" data-type="suv" data-price="350">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+                  <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=600&q=80" alt="Audi RS Q8">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Audi</span>
+                  <h3 class="car-title">RS Q8 Performance</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 5 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Tiptronic</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> V8 Twin</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$350<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=audi-q8" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="Mercedes G63 AMG" data-brand="mercedes" data-type="suv" data-price="490">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+                  <img src="https://images.unsplash.com/photo-1520050206274-a1ae446cb3cc?auto=format&fit=crop&w=600&q=80" alt="Mercedes G63 AMG">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Mercedes</span>
+                  <h3 class="car-title">G63 AMG G-Wagon</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 5 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> Auto</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Bi-Turbo</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$490<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=g-wagon" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="car-card glass-card catalog-car-item" data-name="Cayenne Coupe" data-brand="porsche" data-type="suv" data-price="310">
+                <div class="car-img-box">
+                  <div class="car-rating-badge"><i data-lucide="star"></i> 4.8</div>
+                  <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Porsche Cayenne Turbo">
+                </div>
+                <div class="car-body">
+                  <span class="car-brand-name" style="color:var(--text-light-muted)">Porsche</span>
+                  <h3 class="car-title">Cayenne Turbo</h3>
+                  <div class="car-specs-grid">
+                    <div class="car-spec-item"><i data-lucide="users"></i> 5 Pass</div>
+                    <div class="car-spec-item"><i data-lucide="gauge"></i> PDK</div>
+                    <div class="car-spec-item"><i data-lucide="fuel"></i> Twin Turbo</div>
+                    <div class="car-spec-item"><i data-lucide="snowflake"></i> A/C</div>
+                  </div>
+                  <div class="car-footer">
+                    <div class="car-price-box">
+                      <span class="car-price-lbl" style="color:var(--text-light-muted)">Per Day</span>
+                      <span class="car-price">$310<span>/day</span></span>
+                    </div>
+                    <a href="car-details.html?car=porsche-cayenne" class="btn car-rent-btn">Rent Now</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-col">
+          <a href="index.html" class="logo-link">
+            <div class="logo-img-mock">
+              <i data-lucide="key-round"></i>
+            </div>
+            <span class="logo-text" style="color:#fff">Ankit Rentals</span>
+          </a>
+          <p class="footer-desc-text">Frictionless luxury mobility. Book premium V12 sports coupes and electric performance hypercars on-demand with instant smartphone virtual keys.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-circle" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-circle" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Platform</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home portal</a></li>
+            <li><a href="cars.html">Fleet List</a></li>
+            <li><a href="about.html">About US</a></li>
+            <li><a href="contact.html">Connec HQ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Fleet Hubs</h4>
+          <ul class="footer-links-list">
+            <li><a href="cars.html?brand=lamborghini">Lamborghini</a></li>
+            <li><a href="cars.html?brand=porsche">Porsche</a></li>
+            <li><a href="cars.html?brand=ferrari">Ferrari</a></li>
+            <li><a href="cars.html?brand=audi">Audi R8</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>Dispatch Feed</h4>
+          <p>Subscribe to receive system notices, fleet additions, and promotional codes.</p>
+          <form class="news-form" onsubmit="event.preventDefault(); alert('Transmission linked!'); this.reset();">
+            <input type="email" placeholder="e.g. manager@domain.com" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ankit. All rights reserved.</p>
+        <p>Premium Luxury Handovers • Direct to Terminal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

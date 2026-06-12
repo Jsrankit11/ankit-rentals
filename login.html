@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Sign Up — Ankit Rentals</title>
+  <meta name="description" content="Access your Ankit Rentals account to manage reservations, check security keys and customize profile settings.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2300f2fe%22/><text y=%2270%22 x=%2225%22 font-size=%2255%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22%230a0e29%22>AR</text></svg>">
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="loader-brand">Ankit Rentals</div>
+    <div class="loader-track-bg">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo-link">
+        <div class="logo-img-mock">
+          <i data-lucide="key-round"></i>
+        </div>
+        <span class="logo-text">Ankit Rentals</span>
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <div class="nav-cta-box">
+        <a href="login.html" class="nav-login">Sign In</a>
+        <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="login-section">
+      <div class="container" style="display:flex; justify-content:center; align-items:center;">
+        
+        <div class="auth-container glass-card">
+          
+          <div class="auth-header">
+            <h2 id="auth-title">Welcome Back</h2>
+            <p id="auth-sub">New to Ankit? <a href="#" id="auth-toggle-btn">Create Account</a></p>
+          </div>
+          
+          <form class="auth-form" onsubmit="event.preventDefault(); alert('Authentication success! Node key granted.'); window.location.href = 'index.html';">
+            <div id="extra-auth-fields" class="form-group-contact" style="display:none; flex-direction:column; gap:8px;">
+              <label for="auth-name">FullName</label>
+              <input type="text" id="auth-name" class="form-input" style="padding-left:15px;" placeholder="John Sterling">
+            </div>
+            
+            <div class="form-group-contact">
+              <label for="auth-email">Email Node</label>
+              <input type="email" id="auth-email" class="form-input" style="padding-left:15px;" placeholder="user@domain.com" required>
+            </div>
+            
+            <div class="form-group-contact">
+              <label for="auth-password">Password Code</label>
+              <input type="password" id="auth-password" class="form-input" style="padding-left:15px;" placeholder="••••••••" required>
+            </div>
+            
+            <div class="auth-remember-row">
+              <label class="remember-label">
+                <input type="checkbox"> Remember Node
+              </label>
+              <a href="#">Forgot Password?</a>
+            </div>
+            
+            <button type="submit" id="auth-submit-btn" class="btn btn-primary" style="width: 100%; padding: 15px; margin-top: 10px;">
+              Sign In
+            </button>
+          </form>
+          
+          <div class="auth-divider">or synchronize with</div>
+          
+          <div class="social-login-grid">
+            <a href="#" class="social-login-btn">
+              <i data-lucide="chrome" style="color:var(--primary-neon)"></i> Google
+            </a>
+            <a href="#" class="social-login-btn">
+              <i data-lucide="smartphone" style="color:var(--secondary-neon)"></i> Apple ID
+            </a>
+          </div>
+          
+        </div>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-col">
+          <a href="index.html" class="logo-link">
+            <div class="logo-img-mock">
+              <i data-lucide="key-round"></i>
+            </div>
+            <span class="logo-text" style="color:#fff">Ankit Rentals</span>
+          </a>
+          <p class="footer-desc-text">Frictionless luxury mobility. Book premium V12 sports coupes and electric performance hypercars on-demand with instant smartphone virtual keys.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-circle" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-circle" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Platform</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home portal</a></li>
+            <li><a href="cars.html">Fleet List</a></li>
+            <li><a href="about.html">About US</a></li>
+            <li><a href="contact.html">Connec HQ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Fleet Hubs</h4>
+          <ul class="footer-links-list">
+            <li><a href="cars.html?brand=lamborghini">Lamborghini</a></li>
+            <li><a href="cars.html?brand=porsche">Porsche</a></li>
+            <li><a href="cars.html?brand=ferrari">Ferrari</a></li>
+            <li><a href="cars.html?brand=audi">Audi R8</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>Dispatch Feed</h4>
+          <p>Subscribe to receive system notices, fleet additions, and promotional codes.</p>
+          <form class="news-form" onsubmit="event.preventDefault(); alert('Transmission linked!'); this.reset();">
+            <input type="email" placeholder="e.g. manager@domain.com" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ankit. All rights reserved.</p>
+        <p>Premium Luxury Handovers • Direct to Terminal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankit Rentals — Premium Luxury Car Rental Fleet</title>
+  <meta name="description" content="Experience unparalleled driving pleasure. Ankit Rentals offers premium luxury vehicles, sports cars, and hypercars with instant online booking.">
+  <meta name="keywords" content="luxury car rental, sports car hire, luxury car hire, rent a lamborghini, rent a porsche, supercar rental, premium car rental">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2300f2fe%22/><text y=%2270%22 x=%2225%22 font-size=%2255%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22%230a0e29%22>AR</text></svg>">
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="loader-brand">Ankit Rentals</div>
+    <div class="loader-track-bg">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo-link">
+        <div class="logo-img-mock">
+          <i data-lucide="key-round"></i>
+        </div>
+        <span class="logo-text">Ankit Rentals</span>
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <div class="nav-cta-box">
+        <a href="login.html" class="nav-login">Sign In</a>
+        <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      </div>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="background-image: url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1500&q=80');">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="section-tag">Luxury Mobility</span>
+          <h1 class="hero-title">Find, Book & Drive <br>Your <span>Dream Car</span></h1>
+          <p class="hero-sub">Rent elite premium vehicles, sports coupes, and performance hypercars anytime, anywhere.</p>
+        </div>
+        
+        <div class="search-panel glass-card">
+          <form class="search-form" action="cars.html" method="GET">
+            <div class="form-group-item">
+              <label><i data-lucide="map-pin"></i> Pickup Location</label>
+              <div class="form-input-container">
+                <i data-lucide="search" style="left:12px; color:var(--text-light-muted)"></i>
+                <input type="text" class="form-input" placeholder="City, airport, or zip code..." required>
+              </div>
+            </div>
+            
+            <div class="form-group-item">
+              <label><i data-lucide="calendar"></i> Pickup Date</label>
+              <div class="form-input-container">
+                <input type="date" class="form-input" style="padding-left:15px" required>
+              </div>
+            </div>
+            
+            <div class="form-group-item">
+              <label><i data-lucide="calendar"></i> Return Date</label>
+              <div class="form-input-container">
+                <input type="date" class="form-input" style="padding-left:15px" required>
+              </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="height: 50px; width: 100%;">
+              Search Fleet <i data-lucide="arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular-brands">
+      <div class="brands-container">
+        <div class="brands-track">
+          <div class="brand-logo-item"><i data-lucide="zap"></i> Lamborghini</div>
+          <div class="brand-logo-item"><i data-lucide="cpu"></i> BMW</div>
+          <div class="brand-logo-item"><i data-lucide="shield"></i> Porsche</div>
+          <div class="brand-logo-item"><i data-lucide="atom"></i> Audi</div>
+          <div class="brand-logo-item"><i data-lucide="combine"></i> Mercedes</div>
+          <div class="brand-logo-item"><i data-lucide="activity"></i> Ferrari</div>
+          
+          <div class="brand-logo-item"><i data-lucide="zap"></i> Lamborghini</div>
+          <div class="brand-logo-item"><i data-lucide="cpu"></i> BMW</div>
+          <div class="brand-logo-item"><i data-lucide="shield"></i> Porsche</div>
+          <div class="brand-logo-item"><i data-lucide="atom"></i> Audi</div>
+          <div class="brand-logo-item"><i data-lucide="combine"></i> Mercedes</div>
+          <div class="brand-logo-item"><i data-lucide="activity"></i> Ferrari</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-it-works bg-white-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Booking Process</span>
+          <h2 class="section-title">Rent in <span>Three Easy Steps</span></h2>
+          <p class="section-desc">Our streamlined digital portal enables rapid booking, zero paper files, and contactless key handovers.</p>
+        </div>
+        
+        <div class="how-it-works-grid">
+          <div class="work-card light-glass-card">
+            <div class="work-icon-box">
+              <i data-lucide="map-pinned"></i>
+            </div>
+            <h3 class="work-title">1. Choose Location</h3>
+            <p class="work-desc">Enter your target delivery city or terminal airport. We deliver right to your location portal.</p>
+          </div>
+          
+          <div class="work-card light-glass-card">
+            <div class="work-icon-box">
+              <i data-lucide="calendar-days"></i>
+            </div>
+            <h3 class="work-title">2. Select Dates</h3>
+            <p class="work-desc">Select pickup and dropoff dates. Choose short daily nodes or long-term multi-week blocks.</p>
+          </div>
+          
+          <div class="work-card light-glass-card">
+            <div class="work-icon-box">
+              <i data-lucide="key"></i>
+            </div>
+            <h3 class="work-title">3. Book Instantly</h3>
+            <p class="work-desc">Secure payment online. Your rental includes full premium insurance and contactless virtual keys.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-cars bg-white-section" id="cars" style="border-top: 1px solid rgba(15,23,42,0.05);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Elite Fleet</span>
+          <h2 class="section-title">Explore Our <span>Featured Supercars</span></h2>
+          <p class="section-desc">Browse our curated selection of high-performance models available for reservation immediately.</p>
+        </div>
+        
+        <div class="featured-cars-grid">
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+              <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=600&q=80" alt="Lamborghini Aventador SVJ" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Lamborghini</span>
+              <h3 class="car-title">Aventador SVJ</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 2 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> Automatic</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol (V12)</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$950<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=lamborghini" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="Porsche 911 GT3 RS" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Porsche</span>
+              <h3 class="car-title">911 GT3 RS</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 2 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> PDK Auto</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$650<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=porsche" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.8</div>
+              <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=600&q=80" alt="Audi R8 Spyder" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Audi</span>
+              <h3 class="car-title">R8 Spyder V10</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 2 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> S-Tronic</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$580<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=audi" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 5.0</div>
+              <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=600&q=80" alt="Ferrari F8 Tributo" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Ferrari</span>
+              <h3 class="car-title">F8 Tributo</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 2 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> F1 Dual-Clutch</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Twin-Turbo V8</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$880<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=ferrari" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.8</div>
+              <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=600&q=80" alt="Mercedes-AMG GT R" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Mercedes</span>
+              <h3 class="car-title">AMG GT R Coupe</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 2 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> Automatic</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$450<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=mercedes" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.7</div>
+              <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=600&q=80" alt="BMW M4 Competition" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">BMW</span>
+              <h3 class="car-title">M4 Competition</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 4 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> Automatic</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$320<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=bmw" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+              <img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?auto=format&fit=crop&w=600&q=80" alt="Aston Martin Vantage" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Aston Martin</span>
+              <h3 class="car-title">Vantage V8</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 2 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> Automatic</div>
+                <div class="car-spec-item"><i data-lucide="fuel"></i> Petrol</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$500<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=aston-martin" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="car-card light-glass-card">
+            <div class="car-img-box">
+              <div class="car-rating-badge"><i data-lucide="star"></i> 4.9</div>
+              <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=80" alt="Tesla Model S Plaid" loading="lazy">
+            </div>
+            <div class="car-body">
+              <span class="car-brand-name">Tesla</span>
+              <h3 class="car-title">Model S Plaid</h3>
+              <div class="car-specs-grid">
+                <div class="car-spec-item"><i data-lucide="users"></i> 5 Passengers</div>
+                <div class="car-spec-item"><i data-lucide="gauge"></i> Single Speed</div>
+                <div class="car-spec-item"><i data-lucide="zap"></i> Electric (Plaid)</div>
+                <div class="car-spec-item"><i data-lucide="snowflake"></i> Climate Control</div>
+              </div>
+              <div class="car-footer">
+                <div class="car-price-box">
+                  <span class="car-price-lbl">Per Day</span>
+                  <span class="car-price">$290<span>/day</span></span>
+                </div>
+                <a href="car-details.html?car=tesla" class="btn car-rent-btn">Rent Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 50px;">
+          <a href="cars.html" class="btn btn-dark">View All Fleet Cars</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-choose-us" id="why-choose-us">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Value Proposition</span>
+          <h2 class="section-title">Why Drive with <span>Ankit</span></h2>
+          <p class="section-desc">We combine luxury hospitality protocols with edge-node mobile reservation technology.</p>
+        </div>
+        
+        <div class="why-grid">
+          <div class="why-card glass-card">
+            <div class="why-icon-box">
+              <i data-lucide="badge-dollar-sign"></i>
+            </div>
+            <h3 class="why-title">Best Price Guarantee</h3>
+            <p class="why-desc">We match any legitimate luxury rental quotes. Drive premium assets at the best rates in the industry.</p>
+          </div>
+          
+          <div class="why-card glass-card">
+            <div class="why-icon-box">
+              <i data-lucide="headphones"></i>
+            </div>
+            <h3 class="why-title">24/7 Support Portal</h3>
+            <p class="why-desc">Access our VIP concierge lines globally. Roadside assistance or route changes are processed instantly.</p>
+          </div>
+          
+          <div class="why-card glass-card">
+            <div class="why-icon-box">
+              <i data-lucide="calendar-x"></i>
+            </div>
+            <h3 class="why-title">Free Cancellation</h3>
+            <p class="why-desc">Cancel or modify rental reservations free of charge up to 24 hours prior to scheduled handovers.</p>
+          </div>
+          
+          <div class="why-card glass-card">
+            <div class="why-icon-box">
+              <i data-lucide="pocket-knife"></i>
+            </div>
+            <h3 class="why-title">Instant Booking</h3>
+            <p class="why-desc">Skip long rental counter lines. Secure your vehicle reservation instantly with cryptographic keys.</p>
+          </div>
+          
+          <div class="why-card glass-card">
+            <div class="why-icon-box">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <h3 class="why-title">100% Verified Fleet</h3>
+            <p class="why-desc">Every hypercar undergoes meticulous multi-point visual, hardware, and safety diagnostics.</p>
+          </div>
+          
+          <div class="why-card glass-card">
+            <div class="why-icon-box">
+              <i data-lucide="credit-card"></i>
+            </div>
+            <h3 class="why-title">Secure Payments</h3>
+            <p class="why-desc">Process reservation contracts securely via encrypted checkout gateways or digital wallets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-num" data-target="50000" data-suffix="+">0</div>
+            <div class="stat-lbl">Active Customers</div>
+          </div>
+          
+          <div class="stat-item">
+            <div class="stat-num" data-target="10000" data-suffix="+">0</div>
+            <div class="stat-lbl">Premium Vehicles</div>
+          </div>
+          
+          <div class="stat-item">
+            <div class="stat-num" data-target="100" data-suffix="+">0</div>
+            <div class="stat-lbl">Cities Covered</div>
+          </div>
+          
+          <div class="stat-item">
+            <div class="stat-num" data-target="4.9" data-suffix="/5">0</div>
+            <div class="stat-lbl">Average Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials bg-white-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reviews</span>
+          <h2 class="section-title">Pioneer <span>Feedback</span></h2>
+          <p class="section-desc">Read testimonials from clients who rent our luxury assets for VIP travel, corporate events, and weekend drives.</p>
+        </div>
+        
+        <div class="testimonials-slider-box light-glass-card">
+          <div class="testimonials-track-view">
+            <div class="testimonials-track" id="testimonials-track">
+              <div class="testimonial-slide">
+                <p class="testimonial-quote-box">
+                  "The booking was absolutely seamless. Picked up the Porsche 911 GT3 RS at SF Terminal. Clean interior, flawless engine parameters. The digital key code worked on my phone instantly."
+                </p>
+                <div class="testimonial-avatar-box">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Sarah Jenkins" class="testimonial-img" loading="lazy">
+                  <div class="testimonial-info">
+                    <h4>Sarah Jenkins</h4>
+                    <span>Managing Director at Apex Ventures</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="testimonial-slide">
+                <p class="testimonial-quote-box">
+                  "Unbelievable customer support concierge. My flight was delayed, and they automatically adjusted my dropoff times and redirected the car to my private hanger. The Aventador SVJ is a monster."
+                </p>
+                <div class="testimonial-avatar-box">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus Sterling" class="testimonial-img" loading="lazy">
+                  <div class="testimonial-info">
+                    <h4>Marcus Sterling</h4>
+                    <span>Founder of Sterling Aviation</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="testimonial-slide">
+                <p class="testimonial-quote-box">
+                  "Ankit Rentals represents the future of luxury transportation. High-end selection, transparent flat pricing, and impeccable delivery. It has become my go-to business solution."
+                </p>
+                <div class="testimonial-avatar-box">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Dr. Evelyn Shaw" class="testimonial-img" loading="lazy">
+                  <div class="testimonial-info">
+                    <h4>Dr. Evelyn Shaw</h4>
+                    <span>VP of Product at BioGen Labs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonials-dots" id="testimonials-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mobile-app" id="mobile-app">
+      <div class="container">
+        <div class="app-grid">
+          <div class="app-content">
+            <span class="section-tag">Ankit Mobile</span>
+            <h2 class="section-title">Rent Luxury Cars <span>From Anywhere</span></h2>
+            <p class="section-desc" style="color:var(--text-light-muted); margin: 20px 0 30px 0;">
+              Unlock your reserved sports car, manage security preferences, edit rental schedules, and reach support agents directly via our iOS and Android node hubs.
+            </p>
+            <div class="app-store-btns">
+              <a href="#" class="app-store-btn">
+                <i data-lucide="smartphone"></i>
+                <div>
+                  <span>Download on the</span>
+                  <span>App Store</span>
+                </div>
+              </a>
+              
+              <a href="#" class="app-store-btn">
+                <i data-lucide="play"></i>
+                <div>
+                  <span>Get it on</span>
+                  <span>Google Play</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          
+          <div class="app-visual-box">
+            <div class="phone-wrapper">
+              <div class="phone-inner">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span style="font-size:0.75rem; font-weight:700; color:var(--primary-neon)">Ankit Rentals</span>
+                  <i data-lucide="user" style="width:14px; height:14px;"></i>
+                </div>
+                
+                <div style="margin: 30px 0; text-align:center;">
+                  <span style="font-size:0.75rem; text-transform:uppercase; color:var(--text-light-muted)">Select Vehicle</span>
+                  <h4 style="font-family:var(--font-headings); font-size:1.15rem; font-weight:800; margin-top:5px;">Porsche 911</h4>
+                </div>
+                
+                <div style="background:rgba(255,255,255,0.05); padding:10px; border-radius:10px; border:1px solid rgba(255,255,255,0.08);">
+                  <div style="display:flex; justify-content:space-between; font-size:0.65rem; color:var(--text-light-muted)">
+                    <span>VEHICLE STATUS</span>
+                    <span style="color:#22c55e">LOCKED</span>
+                  </div>
+                  <button class="btn btn-primary btn-sm" style="width:100%; height:32px; padding:0; margin-top:10px; font-size:0.75rem;">Unlock Door</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact bg-white-section" id="contact" style="border-top:1px solid rgba(15,23,42,0.05);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Connection Node</span>
+          <h2 class="section-title">Connect with <span>HQ Showrooms</span></h2>
+          <p class="section-desc">Reach out to request custom vehicle configurations, corporate fleet lease rates, or VIP airport dropoffs.</p>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-card-box light-glass-card">
+            <form class="contact-form" id="contact-form">
+              <div class="form-group-contact">
+                <label for="contact-name">Moniker Name</label>
+                <input type="text" id="contact-name" class="contact-input" placeholder="e.g. John Sterling" required>
+              </div>
+              
+              <div class="form-group-contact">
+                <label for="contact-email">Email Node</label>
+                <input type="email" id="contact-email" class="contact-input" placeholder="e.g. contact@sterling.com" required>
+              </div>
+              
+              <div class="form-group-contact">
+                <label for="contact-msg">Transmission Content</label>
+                <textarea id="contact-msg" class="contact-input" placeholder="Detail your vehicle specifications..." required></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width:100%; padding:15px; margin-top:10px;">
+                <i data-lucide="send"></i> Dispatch Message
+              </button>
+            </form>
+          </div>
+          
+          <div class="contact-info-panel">
+            <div class="info-item-box light-glass-card">
+              <div class="info-item-header">
+                <div class="info-icon"><i data-lucide="mail"></i></div>
+                <h4>Email Hub</h4>
+              </div>
+              <p>transmissions@ankitrentals.dev</p>
+              <p>support@ankitrentals.dev</p>
+            </div>
+            
+            <div class="info-item-box light-glass-card">
+              <div class="info-item-header">
+                <div class="info-icon"><i data-lucide="phone-call"></i></div>
+                <h4>Hotlines</h4>
+              </div>
+              <p>+1 (800) 999-ANKIT</p>
+              <p>+1 (415) 555-FLIGHT</p>
+            </div>
+            
+            <div class="info-item-box light-glass-card" style="padding: 15px;">
+              <div style="width: 100%; height: 160px; border-radius: 8px; overflow:hidden; border:1px solid var(--border-light); position:relative; background:#030514;">
+                <div style="width:100%; height:100%; opacity:0.8; background-image: radial-gradient(rgba(0, 242, 254, 0.15) 1px, transparent 1px); background-size:15px 15px;"></div>
+                <div style="position:absolute; top:45%; left:50%; transform:translate(-50%,-50%); width:12px; height:12px; background:var(--primary-neon); border-radius:50%; box-shadow:0 0 10px var(--primary-neon)"></div>
+                <div style="position:absolute; bottom:10px; left:10px; background:rgba(255,255,255,0.9); padding:5px 10px; border-radius:4px; font-size:0.65rem; color:#03040b; font-weight:700">HQ Showroom • Palo Alto, CA</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-col">
+          <a href="index.html" class="logo-link">
+            <div class="logo-img-mock">
+              <i data-lucide="key-round"></i>
+            </div>
+            <span class="logo-text" style="color:#fff">Ankit Rentals</span>
+          </a>
+          <p class="footer-desc-text">Frictionless luxury mobility. Book premium V12 sports coupes and electric performance hypercars on-demand with instant smartphone virtual keys.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-circle" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-circle" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-circle" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Platform</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home portal</a></li>
+            <li><a href="cars.html">Fleet List</a></li>
+            <li><a href="about.html">About US</a></li>
+            <li><a href="contact.html">Connec HQ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>Fleet Hubs</h4>
+          <ul class="footer-links-list">
+            <li><a href="cars.html?brand=lamborghini">Lamborghini</a></li>
+            <li><a href="cars.html?brand=porsche">Porsche</a></li>
+            <li><a href="cars.html?brand=ferrari">Ferrari</a></li>
+            <li><a href="cars.html?brand=audi">Audi R8</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>Dispatch Feed</h4>
+          <p>Subscribe to receive system notices, fleet additions, and promotional codes.</p>
+          <form class="news-form" onsubmit="event.preventDefault(); alert('Transmission linked!'); this.reset();">
+            <input type="email" placeholder="e.g. manager@domain.com" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ankit. All rights reserved.</p>
+        <p>Premium Luxury Handovers • Direct to Terminal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
